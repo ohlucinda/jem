@@ -28,13 +28,13 @@
 :root { color-scheme: dark; --background:#020202; --text:#efefec; --secondary:#b4b7b7; }
 * { box-sizing:border-box; }
 html { background:var(--background); }
-body { margin:0; min-height:100vh; background:var(--background); color:var(--text); font-family:"adobe-caslon-pro","Adobe Caslon Pro",Georgia,serif; -webkit-font-smoothing:antialiased; }
+body { margin:0; min-height:100vh; background:var(--background); color:var(--text); font-family:"adobe-caslon-pro"; -webkit-font-smoothing:antialiased; }
 a { color:inherit; text-decoration:none; }
 a:focus-visible { outline:2px solid #b3e6cd; outline-offset:6px; }
 .site-header { width:100%; padding:clamp(26px,3vw,44px) clamp(30px,6vw,90px) 0; display:flex; justify-content:flex-end; align-items:center; }
 
 .site-nav { display:flex; align-items:center; justify-content:flex-end; gap:clamp(19px,2.6vw,39px); flex-wrap:wrap; }
-.site-nav a { font-family:"adobe-caslon-pro",Georgia,serif; font-size:clamp(16px,1.32vw,20px); font-style:normal; font-weight:400; letter-spacing:.015em; text-transform:none; color:#c8c8c6; line-height:1.3; white-space:nowrap; }
+.site-nav a { font-family:"adobe-caslon-pro"; font-size:clamp(16px,1.32vw,20px); font-style:normal; font-weight:400; letter-spacing:.015em; text-transform:none; color:#c8c8c6; line-height:1.3; white-space:nowrap; }
 .site-nav a[aria-current="page"] { color:#f7f5ef; text-decoration:underline; text-decoration-thickness:1px; text-decoration-color:#6d7475; text-underline-offset:8px; }
 .site-nav a:hover { opacity:.72; }
 .about { width:min(760px,calc(100% - 56px)); margin:0 auto; padding:clamp(92px,12vh,132px) 0 145px; }
@@ -87,7 +87,7 @@ a:focus-visible { outline:2px solid #b3e6cd; outline-offset:6px; }
   left:clamp(30px,6vw,90px);
   top:clamp(26px,3vw,44px);
   padding-top:6px;
-  font-family:"adobe-caslon-pro",Georgia,serif;
+  font-family:"adobe-caslon-pro";
   font-size:clamp(20px,1.8vw,24px);
   font-weight:400;
   letter-spacing:.015em;
@@ -134,7 +134,11 @@ p{font-size:clamp(20px,2vw,27px);font-weight:400;line-height:1.6;color:#b4b7b7;m
 
 @media(max-width:700px){main{width:calc(100% - 60px);min-height:calc(100dvh - 110px);padding:80px 0 130px}}
 </style>
-</head>
+
+<style id="jem-approved-language-fonts">
+html[lang="ja"] body,html[lang="ja"] body :lang(ja),html[lang="en"] body :lang(ja){font-family:"Hiragino Mincho ProN"}
+html[lang="en"] body,html[lang="en"] body :lang(en),html[lang="ja"] body :lang(en){font-family:"adobe-caslon-pro"}
+</style></head>
 <body>
 <header class="site-header">
   <a class="home-back" href="https://jem.ohlucinda.com/" aria-label="Back to Home">&lt; back</a>
